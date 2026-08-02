@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+publish/
+*.user
+X670E-E.exe
+X670E-E_Status.exe
