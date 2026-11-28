@@ -139,6 +139,7 @@ public partial class MainForm : Form
         AutoScaleMode = AutoScaleMode.None;
 
         Text = "ASUS ROG STRIX X670E-E Gaming WiFi — Board Map";
+        Icon = Icon.ExtractAssociatedIcon(Environment.ProcessPath ?? Application.ExecutablePath);
         StartPosition = FormStartPosition.Manual;
         FormBorderStyle = FormBorderStyle.FixedSingle;
         MaximizeBox = false;

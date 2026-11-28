@@ -10,7 +10,7 @@
     <AssemblyName>X670E-E</AssemblyName>
     <Product>X670E-E</Product>
     <AssemblyTitle>ASUS ROG STRIX X670E-E Board Map</AssemblyTitle>
-    <ApplicationIcon />
+    <ApplicationIcon>Assets\icon.ico</ApplicationIcon>
     <InvariantGlobalization>true</InvariantGlobalization>
 
     <!-- Single-file, self-contained publish settings -->
