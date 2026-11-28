@@ -1,3 +1,16 @@
 @echo off
+rem build.bat - builds the Release version of X670E-E (single self-contained .exe) via build.ps1.
+rem The GitHub "Release" workflow runs this same script, then zips the .exe with README.md and app_image.jpg.
+rem -- the .NET 9 SDK: if it is missing, offer to install it with winget --
+dotnet --list-sdks 2>nul | findstr /b "9." >nul
+if errorlevel 1 if not defined CI (
+    echo The .NET 9 SDK was not found.
+    choice /m "Install it now with winget"
+    if not errorlevel 2 winget install -e --id Microsoft.DotNet.SDK.9 --accept-package-agreements --accept-source-agreements
+    set "PATH=%ProgramFiles%\dotnet;%PATH%"
+)
+
 powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0build.ps1"
-pause
+set "RC=%errorlevel%"
+if not defined CI pause
+exit /b %RC%

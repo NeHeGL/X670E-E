@@ -8,7 +8,7 @@ which M.2 slots, DIMMs, and PCIe devices are populated, how lanes are shared,
 and whether your memory layout looks healthy.
 
 <p align="center">
-  <img src="app.jpg" alt="X670E-E Board Map screenshot" width="480">
+  <img src="app_image.jpg" alt="X670E-E Board Map screenshot" width="480">
 </p>
 
 ## What it tries to do
@@ -40,16 +40,11 @@ Grab the latest release zip from
 [Releases](https://github.com/NeHeGL/X670E-E/releases). Extract and run
 `X670E-E.exe` — no installer.
 
-## Build from source
+## Building from source
 
-Requires [.NET 9 SDK](https://dotnet.microsoft.com/download).
+Run **`build.bat`** (double-click it, or run it from a command prompt in this folder). It needs the [.NET 9 SDK](https://dotnet.microsoft.com/download) and publishes a self-contained single-file `X670E-E.exe` next to the project files (publish settings live in `X670E-E.csproj`).
 
-```powershell
-.\build.ps1
-```
-
-That publishes a self-contained single-file `X670E-E.exe` next to the project
-files. Publish settings live in `X670E-E.csproj`.
+Releases are made the same way: the GitHub **Release** workflow (`.github/workflows/release.yml`, run from the Actions tab with a version such as `v1.2.3`) runs `build.bat`, then publishes `X670E-E-vX.Y.Z-windows-x64.zip` holding the program, `README.md` and `app_image.jpg`.
 
 ## Notes
 
