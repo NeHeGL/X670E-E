@@ -53,3 +53,9 @@ Releases are made the same way: the GitHub **Release** workflow (`.github/workfl
 - Memory advice follows ASUS’s preferred DIMM population (A2/B2 for two sticks).
 - PCIe/NVMe link info comes from the live PCI topology + SMBIOS; run as a normal
   user (no admin required for the usual WMI/SMBIOS reads).
+
+## License
+
+Licensed under the **GNU General Public License v3.0** (GPL-3.0). Free to use and change; if you share a modified version, you must share its source under the same license. See [LICENSE](LICENSE).
+
+© 2026 Jeff Molofee
