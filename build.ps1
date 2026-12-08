@@ -11,7 +11,7 @@ if ($LASTEXITCODE -ne 0) {
     exit $LASTEXITCODE
 }
 
-$publishDir = Join-Path $PSScriptRoot "bin\Release\net9.0-windows\win-x64\publish"
+$publishDir = Join-Path $PSScriptRoot "bin\Release\net10.0-windows\win-x64\publish"
 $exePath = Join-Path $publishDir "X670E-E.exe"
 
 if (-not (Test-Path $exePath)) {
