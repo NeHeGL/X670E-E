@@ -50,7 +50,7 @@ Grab the latest release zip from
 
 Run **`build.bat`** (double-click it, or run it from a command prompt in this folder). It needs the [.NET 10 SDK](https://dotnet.microsoft.com/download) and publishes a self-contained single-file `X670E-E.exe` next to the project files (publish settings live in `X670E-E.csproj`).
 
-Releases are made the same way: the GitHub **Release** workflow (`.github/workflows/release.yml`, run from the Actions tab with a version such as `v1.2.3`) runs `build.bat`, then publishes `X670E-E-vX.Y.Z-windows-x64.zip` holding the program, `README.md` and `app_image.jpg`.
+Releases are made the same way: the GitHub **Release** workflow (`.github/workflows/release.yml`, run from the Actions tab with a version such as `v1.2.3`) runs `build.bat`, then publishes `X670E-E-vX.Y.Z-windows-x64.zip` holding the program, `README.md`, `LICENSE` and `app_image.jpg`.
 
 ## Notes
 
