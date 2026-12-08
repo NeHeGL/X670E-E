@@ -28,6 +28,12 @@ system and paints the answers onto the board:
 It only runs on the **ROG STRIX X670E-E**. Slot geometry and lane-sharing rules
 are board-specific; other X670E variants will be refused at launch.
 
+## What's new
+
+### v1.2.1
+
+- Updated from .NET 9 to .NET 10 LTS. .NET 9 support ended on 2026-11-10; the `.exe` is still self-contained, so there is nothing new to install.
+
 ## Requirements
 
 - Windows 10/11 x64
