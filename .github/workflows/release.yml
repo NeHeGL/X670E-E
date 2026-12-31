@@ -23,7 +23,7 @@ env:
   APP_FILES: 'X670E-E.exe'
 
 jobs:
-  win-release:
+  windows-release:
     runs-on: windows-latest
     steps:
       - name: Checkout
