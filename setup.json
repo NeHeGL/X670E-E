@@ -1,0 +1,16 @@
+{
+  "name": "X670E-E",
+  "modes": [
+    {
+      "key": "app",
+      "label": "Start app",
+      "program": true
+    }
+  ],
+  "build": {
+    "win": "build_windows.bat"
+  },
+  "program": {
+    "win": "X670E-E.exe"
+  }
+}
