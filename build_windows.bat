@@ -1,5 +1,5 @@
 @echo off
-rem build.bat - builds the Release version of X670E-E (single self-contained .exe) via build.ps1.
+rem build_windows.bat - builds the Release version of X670E-E (single self-contained .exe) via build.ps1.
 rem The GitHub "Release" workflow runs this same script, then zips the .exe with README.md and app_image.jpg.
 rem -- the .NET 10 SDK: if it is missing, offer to install it with winget --
 dotnet --list-sdks 2>nul | findstr /b "10." >nul
