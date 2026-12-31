@@ -30,6 +30,10 @@ are board-specific; other X670E variants will be refused at launch.
 
 ## What's new
 
+### v2.0.0
+
+- The Windows build script is now `build_windows.bat` (was `build.bat`). No changes to the program itself.
+
 ### v1.2.1
 
 - Updated from .NET 9 to .NET 10 LTS. .NET 9 support ended on 2026-11-10; the `.exe` is still self-contained, so there is nothing new to install.
